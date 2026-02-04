@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0b0f1a;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  opacity: 0.85;
+}
+
+.paywall-box,
+.vault-link,
+.upgrade-box {
+  background: #141a2e;
+  padding: 25px;
+  border-radius: 14px;
+  margin: 30px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #4f7cff;
+  color: #ffffff;
+}
+
+.secondary {
+  background: #22c55e;
+  color: #000000;
+}
+
+.vault-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 14px 22px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+.password-box {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.password-box code {
+  background: #000000;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+video {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.note,
+.fineprint {
+  opacity: 0.7;
+  font-size: 14px;
+}

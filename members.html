@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Members Area</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>✅ Access Granted</h1>
+  <p class="subtitle">Bookmark this page for future access.</p>
+
+  <!-- FULL VAULT -->
+  <div class="vault-link">
+    <h2>🎥 Full Video Vault (1,000+ Videos)</h2>
+
+    <a href="https://gofile.io/d/HhjsNY" target="_blank" class="vault-btn">
+      Open Video Vault
+    </a>
+
+    <div class="password-box">
+      <span>🔑 Vault Password:</span>
+      <code id="vaultPassword">uaymT7</code>
+      <button onclick="copyPassword()">Copy</button>
+    </div>
+
+    <p class="note">
+      This is what your $30/month membership gives you access to.
+    </p>
+  </div>
+
+  <!-- PREVIEW VIDEOS -->
+  <h2 class="section-title">Preview: Upcoming Premium Site</h2>
+
+  <div class="video-grid">
+    <video controls playsinline webkit-playsinline>
+      <source src="videos/preview1.mp4" type="video/mp4">
+    </video>
+    <video controls playsinline webkit-playsinline>
+      <source src="videos/preview2.mp4" type="video/mp4">
+    </video>
+    <video controls playsinline webkit-playsinline>
+      <source src="videos/preview3.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- UPGRADE -->
+  <div class="upgrade-box">
+    <h3>🚀 Early Access Upgrade</h3>
+    <p>
+      Get immediate access to the upcoming premium site when it launches.<br>
+      One-time bonus for early members.
+    </p>
+
+    <a href="https://www.paypal.me/JohnBooker199/10" class="btn secondary">
+      Upgrade Early — $10
+    </a>
+  </div>
+
+</div>
+
+<script>
+function copyPassword() {
+  const text = document.getElementById("vaultPassword").innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    alert("Password copied!");
+  });
+}
+</script>
+
+</body>
+</html>
